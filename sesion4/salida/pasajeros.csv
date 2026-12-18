@@ -1,0 +1,892 @@
+PassengerId,Survived,Pclass,Sex,Age,Menor
+1,0,3,male,22.0,No
+2,1,1,female,38.0,No
+3,1,3,female,26.0,No
+4,1,1,female,35.0,No
+5,0,3,male,35.0,No
+6,0,3,male,,Sin dato
+7,0,1,male,54.0,No
+8,0,3,male,2.0,Sí
+9,1,3,female,27.0,No
+10,1,2,female,14.0,Sí
+11,1,3,female,4.0,Sí
+12,1,1,female,58.0,No
+13,0,3,male,20.0,No
+14,0,3,male,39.0,No
+15,0,3,female,14.0,Sí
+16,1,2,female,55.0,No
+17,0,3,male,2.0,Sí
+18,1,2,male,,Sin dato
+19,0,3,female,31.0,No
+20,1,3,female,,Sin dato
+21,0,2,male,35.0,No
+22,1,2,male,34.0,No
+23,1,3,female,15.0,Sí
+24,1,1,male,28.0,No
+25,0,3,female,8.0,Sí
+26,1,3,female,38.0,No
+27,0,3,male,,Sin dato
+28,0,1,male,19.0,No
+29,1,3,female,,Sin dato
+30,0,3,male,,Sin dato
+31,0,1,male,40.0,No
+32,1,1,female,,Sin dato
+33,1,3,female,,Sin dato
+34,0,2,male,66.0,No
+35,0,1,male,28.0,No
+36,0,1,male,42.0,No
+37,1,3,male,,Sin dato
+38,0,3,male,21.0,No
+39,0,3,female,18.0,No
+40,1,3,female,14.0,Sí
+41,0,3,female,40.0,No
+42,0,2,female,27.0,No
+43,0,3,male,,Sin dato
+44,1,2,female,3.0,Sí
+45,1,3,female,19.0,No
+46,0,3,male,,Sin dato
+47,0,3,male,,Sin dato
+48,1,3,female,,Sin dato
+49,0,3,male,,Sin dato
+50,0,3,female,18.0,No
+51,0,3,male,7.0,Sí
+52,0,3,male,21.0,No
+53,1,1,female,49.0,No
+54,1,2,female,29.0,No
+55,0,1,male,65.0,No
+56,1,1,male,,Sin dato
+57,1,2,female,21.0,No
+58,0,3,male,28.5,No
+59,1,2,female,5.0,Sí
+60,0,3,male,11.0,Sí
+61,0,3,male,22.0,No
+62,1,1,female,38.0,No
+63,0,1,male,45.0,No
+64,0,3,male,4.0,Sí
+65,0,1,male,,Sin dato
+66,1,3,male,,Sin dato
+67,1,2,female,29.0,No
+68,0,3,male,19.0,No
+69,1,3,female,17.0,Sí
+70,0,3,male,26.0,No
+71,0,2,male,32.0,No
+72,0,3,female,16.0,Sí
+73,0,2,male,21.0,No
+74,0,3,male,26.0,No
+75,1,3,male,32.0,No
+76,0,3,male,25.0,No
+77,0,3,male,,Sin dato
+78,0,3,male,,Sin dato
+79,1,2,male,0.83,Sí
+80,1,3,female,30.0,No
+81,0,3,male,22.0,No
+82,1,3,male,29.0,No
+83,1,3,female,,Sin dato
+84,0,1,male,28.0,No
+85,1,2,female,17.0,Sí
+86,1,3,female,33.0,No
+87,0,3,male,16.0,Sí
+88,0,3,male,,Sin dato
+89,1,1,female,23.0,No
+90,0,3,male,24.0,No
+91,0,3,male,29.0,No
+92,0,3,male,20.0,No
+93,0,1,male,46.0,No
+94,0,3,male,26.0,No
+95,0,3,male,59.0,No
+96,0,3,male,,Sin dato
+97,0,1,male,71.0,No
+98,1,1,male,23.0,No
+99,1,2,female,34.0,No
+100,0,2,male,34.0,No
+101,0,3,female,28.0,No
+102,0,3,male,,Sin dato
+103,0,1,male,21.0,No
+104,0,3,male,33.0,No
+105,0,3,male,37.0,No
+106,0,3,male,28.0,No
+107,1,3,female,21.0,No
+108,1,3,male,,Sin dato
+109,0,3,male,38.0,No
+110,1,3,female,,Sin dato
+111,0,1,male,47.0,No
+112,0,3,female,14.5,Sí
+113,0,3,male,22.0,No
+114,0,3,female,20.0,No
+115,0,3,female,17.0,Sí
+116,0,3,male,21.0,No
+117,0,3,male,70.5,No
+118,0,2,male,29.0,No
+119,0,1,male,24.0,No
+120,0,3,female,2.0,Sí
+121,0,2,male,21.0,No
+122,0,3,male,,Sin dato
+123,0,2,male,32.5,No
+124,1,2,female,32.5,No
+125,0,1,male,54.0,No
+126,1,3,male,12.0,Sí
+127,0,3,male,,Sin dato
+128,1,3,male,24.0,No
+129,1,3,female,,Sin dato
+130,0,3,male,45.0,No
+131,0,3,male,33.0,No
+132,0,3,male,20.0,No
+133,0,3,female,47.0,No
+134,1,2,female,29.0,No
+135,0,2,male,25.0,No
+136,0,2,male,23.0,No
+137,1,1,female,19.0,No
+138,0,1,male,37.0,No
+139,0,3,male,16.0,Sí
+140,0,1,male,24.0,No
+141,0,3,female,,Sin dato
+142,1,3,female,22.0,No
+143,1,3,female,24.0,No
+144,0,3,male,19.0,No
+145,0,2,male,18.0,No
+146,0,2,male,19.0,No
+147,1,3,male,27.0,No
+148,0,3,female,9.0,Sí
+149,0,2,male,36.5,No
+150,0,2,male,42.0,No
+151,0,2,male,51.0,No
+152,1,1,female,22.0,No
+153,0,3,male,55.5,No
+154,0,3,male,40.5,No
+155,0,3,male,,Sin dato
+156,0,1,male,51.0,No
+157,1,3,female,16.0,Sí
+158,0,3,male,30.0,No
+159,0,3,male,,Sin dato
+160,0,3,male,,Sin dato
+161,0,3,male,44.0,No
+162,1,2,female,40.0,No
+163,0,3,male,26.0,No
+164,0,3,male,17.0,Sí
+165,0,3,male,1.0,Sí
+166,1,3,male,9.0,Sí
+167,1,1,female,,Sin dato
+168,0,3,female,45.0,No
+169,0,1,male,,Sin dato
+170,0,3,male,28.0,No
+171,0,1,male,61.0,No
+172,0,3,male,4.0,Sí
+173,1,3,female,1.0,Sí
+174,0,3,male,21.0,No
+175,0,1,male,56.0,No
+176,0,3,male,18.0,No
+177,0,3,male,,Sin dato
+178,0,1,female,50.0,No
+179,0,2,male,30.0,No
+180,0,3,male,36.0,No
+181,0,3,female,,Sin dato
+182,0,2,male,,Sin dato
+183,0,3,male,9.0,Sí
+184,1,2,male,1.0,Sí
+185,1,3,female,4.0,Sí
+186,0,1,male,,Sin dato
+187,1,3,female,,Sin dato
+188,1,1,male,45.0,No
+189,0,3,male,40.0,No
+190,0,3,male,36.0,No
+191,1,2,female,32.0,No
+192,0,2,male,19.0,No
+193,1,3,female,19.0,No
+194,1,2,male,3.0,Sí
+195,1,1,female,44.0,No
+196,1,1,female,58.0,No
+197,0,3,male,,Sin dato
+198,0,3,male,42.0,No
+199,1,3,female,,Sin dato
+200,0,2,female,24.0,No
+201,0,3,male,28.0,No
+202,0,3,male,,Sin dato
+203,0,3,male,34.0,No
+204,0,3,male,45.5,No
+205,1,3,male,18.0,No
+206,0,3,female,2.0,Sí
+207,0,3,male,32.0,No
+208,1,3,male,26.0,No
+209,1,3,female,16.0,Sí
+210,1,1,male,40.0,No
+211,0,3,male,24.0,No
+212,1,2,female,35.0,No
+213,0,3,male,22.0,No
+214,0,2,male,30.0,No
+215,0,3,male,,Sin dato
+216,1,1,female,31.0,No
+217,1,3,female,27.0,No
+218,0,2,male,42.0,No
+219,1,1,female,32.0,No
+220,0,2,male,30.0,No
+221,1,3,male,16.0,Sí
+222,0,2,male,27.0,No
+223,0,3,male,51.0,No
+224,0,3,male,,Sin dato
+225,1,1,male,38.0,No
+226,0,3,male,22.0,No
+227,1,2,male,19.0,No
+228,0,3,male,20.5,No
+229,0,2,male,18.0,No
+230,0,3,female,,Sin dato
+231,1,1,female,35.0,No
+232,0,3,male,29.0,No
+233,0,2,male,59.0,No
+234,1,3,female,5.0,Sí
+235,0,2,male,24.0,No
+236,0,3,female,,Sin dato
+237,0,2,male,44.0,No
+238,1,2,female,8.0,Sí
+239,0,2,male,19.0,No
+240,0,2,male,33.0,No
+241,0,3,female,,Sin dato
+242,1,3,female,,Sin dato
+243,0,2,male,29.0,No
+244,0,3,male,22.0,No
+245,0,3,male,30.0,No
+246,0,1,male,44.0,No
+247,0,3,female,25.0,No
+248,1,2,female,24.0,No
+249,1,1,male,37.0,No
+250,0,2,male,54.0,No
+251,0,3,male,,Sin dato
+252,0,3,female,29.0,No
+253,0,1,male,62.0,No
+254,0,3,male,30.0,No
+255,0,3,female,41.0,No
+256,1,3,female,29.0,No
+257,1,1,female,,Sin dato
+258,1,1,female,30.0,No
+259,1,1,female,35.0,No
+260,1,2,female,50.0,No
+261,0,3,male,,Sin dato
+262,1,3,male,3.0,Sí
+263,0,1,male,52.0,No
+264,0,1,male,40.0,No
+265,0,3,female,,Sin dato
+266,0,2,male,36.0,No
+267,0,3,male,16.0,Sí
+268,1,3,male,25.0,No
+269,1,1,female,58.0,No
+270,1,1,female,35.0,No
+271,0,1,male,,Sin dato
+272,1,3,male,25.0,No
+273,1,2,female,41.0,No
+274,0,1,male,37.0,No
+275,1,3,female,,Sin dato
+276,1,1,female,63.0,No
+277,0,3,female,45.0,No
+278,0,2,male,,Sin dato
+279,0,3,male,7.0,Sí
+280,1,3,female,35.0,No
+281,0,3,male,65.0,No
+282,0,3,male,28.0,No
+283,0,3,male,16.0,Sí
+284,1,3,male,19.0,No
+285,0,1,male,,Sin dato
+286,0,3,male,33.0,No
+287,1,3,male,30.0,No
+288,0,3,male,22.0,No
+289,1,2,male,42.0,No
+290,1,3,female,22.0,No
+291,1,1,female,26.0,No
+292,1,1,female,19.0,No
+293,0,2,male,36.0,No
+294,0,3,female,24.0,No
+295,0,3,male,24.0,No
+296,0,1,male,,Sin dato
+297,0,3,male,23.5,No
+298,0,1,female,2.0,Sí
+299,1,1,male,,Sin dato
+300,1,1,female,50.0,No
+301,1,3,female,,Sin dato
+302,1,3,male,,Sin dato
+303,0,3,male,19.0,No
+304,1,2,female,,Sin dato
+305,0,3,male,,Sin dato
+306,1,1,male,0.92,Sí
+307,1,1,female,,Sin dato
+308,1,1,female,17.0,Sí
+309,0,2,male,30.0,No
+310,1,1,female,30.0,No
+311,1,1,female,24.0,No
+312,1,1,female,18.0,No
+313,0,2,female,26.0,No
+314,0,3,male,28.0,No
+315,0,2,male,43.0,No
+316,1,3,female,26.0,No
+317,1,2,female,24.0,No
+318,0,2,male,54.0,No
+319,1,1,female,31.0,No
+320,1,1,female,40.0,No
+321,0,3,male,22.0,No
+322,0,3,male,27.0,No
+323,1,2,female,30.0,No
+324,1,2,female,22.0,No
+325,0,3,male,,Sin dato
+326,1,1,female,36.0,No
+327,0,3,male,61.0,No
+328,1,2,female,36.0,No
+329,1,3,female,31.0,No
+330,1,1,female,16.0,Sí
+331,1,3,female,,Sin dato
+332,0,1,male,45.5,No
+333,0,1,male,38.0,No
+334,0,3,male,16.0,Sí
+335,1,1,female,,Sin dato
+336,0,3,male,,Sin dato
+337,0,1,male,29.0,No
+338,1,1,female,41.0,No
+339,1,3,male,45.0,No
+340,0,1,male,45.0,No
+341,1,2,male,2.0,Sí
+342,1,1,female,24.0,No
+343,0,2,male,28.0,No
+344,0,2,male,25.0,No
+345,0,2,male,36.0,No
+346,1,2,female,24.0,No
+347,1,2,female,40.0,No
+348,1,3,female,,Sin dato
+349,1,3,male,3.0,Sí
+350,0,3,male,42.0,No
+351,0,3,male,23.0,No
+352,0,1,male,,Sin dato
+353,0,3,male,15.0,Sí
+354,0,3,male,25.0,No
+355,0,3,male,,Sin dato
+356,0,3,male,28.0,No
+357,1,1,female,22.0,No
+358,0,2,female,38.0,No
+359,1,3,female,,Sin dato
+360,1,3,female,,Sin dato
+361,0,3,male,40.0,No
+362,0,2,male,29.0,No
+363,0,3,female,45.0,No
+364,0,3,male,35.0,No
+365,0,3,male,,Sin dato
+366,0,3,male,30.0,No
+367,1,1,female,60.0,No
+368,1,3,female,,Sin dato
+369,1,3,female,,Sin dato
+370,1,1,female,24.0,No
+371,1,1,male,25.0,No
+372,0,3,male,18.0,No
+373,0,3,male,19.0,No
+374,0,1,male,22.0,No
+375,0,3,female,3.0,Sí
+376,1,1,female,,Sin dato
+377,1,3,female,22.0,No
+378,0,1,male,27.0,No
+379,0,3,male,20.0,No
+380,0,3,male,19.0,No
+381,1,1,female,42.0,No
+382,1,3,female,1.0,Sí
+383,0,3,male,32.0,No
+384,1,1,female,35.0,No
+385,0,3,male,,Sin dato
+386,0,2,male,18.0,No
+387,0,3,male,1.0,Sí
+388,1,2,female,36.0,No
+389,0,3,male,,Sin dato
+390,1,2,female,17.0,Sí
+391,1,1,male,36.0,No
+392,1,3,male,21.0,No
+393,0,3,male,28.0,No
+394,1,1,female,23.0,No
+395,1,3,female,24.0,No
+396,0,3,male,22.0,No
+397,0,3,female,31.0,No
+398,0,2,male,46.0,No
+399,0,2,male,23.0,No
+400,1,2,female,28.0,No
+401,1,3,male,39.0,No
+402,0,3,male,26.0,No
+403,0,3,female,21.0,No
+404,0,3,male,28.0,No
+405,0,3,female,20.0,No
+406,0,2,male,34.0,No
+407,0,3,male,51.0,No
+408,1,2,male,3.0,Sí
+409,0,3,male,21.0,No
+410,0,3,female,,Sin dato
+411,0,3,male,,Sin dato
+412,0,3,male,,Sin dato
+413,1,1,female,33.0,No
+414,0,2,male,,Sin dato
+415,1,3,male,44.0,No
+416,0,3,female,,Sin dato
+417,1,2,female,34.0,No
+418,1,2,female,18.0,No
+419,0,2,male,30.0,No
+420,0,3,female,10.0,Sí
+421,0,3,male,,Sin dato
+422,0,3,male,21.0,No
+423,0,3,male,29.0,No
+424,0,3,female,28.0,No
+425,0,3,male,18.0,No
+426,0,3,male,,Sin dato
+427,1,2,female,28.0,No
+428,1,2,female,19.0,No
+429,0,3,male,,Sin dato
+430,1,3,male,32.0,No
+431,1,1,male,28.0,No
+432,1,3,female,,Sin dato
+433,1,2,female,42.0,No
+434,0,3,male,17.0,Sí
+435,0,1,male,50.0,No
+436,1,1,female,14.0,Sí
+437,0,3,female,21.0,No
+438,1,2,female,24.0,No
+439,0,1,male,64.0,No
+440,0,2,male,31.0,No
+441,1,2,female,45.0,No
+442,0,3,male,20.0,No
+443,0,3,male,25.0,No
+444,1,2,female,28.0,No
+445,1,3,male,,Sin dato
+446,1,1,male,4.0,Sí
+447,1,2,female,13.0,Sí
+448,1,1,male,34.0,No
+449,1,3,female,5.0,Sí
+450,1,1,male,52.0,No
+451,0,2,male,36.0,No
+452,0,3,male,,Sin dato
+453,0,1,male,30.0,No
+454,1,1,male,49.0,No
+455,0,3,male,,Sin dato
+456,1,3,male,29.0,No
+457,0,1,male,65.0,No
+458,1,1,female,,Sin dato
+459,1,2,female,50.0,No
+460,0,3,male,,Sin dato
+461,1,1,male,48.0,No
+462,0,3,male,34.0,No
+463,0,1,male,47.0,No
+464,0,2,male,48.0,No
+465,0,3,male,,Sin dato
+466,0,3,male,38.0,No
+467,0,2,male,,Sin dato
+468,0,1,male,56.0,No
+469,0,3,male,,Sin dato
+470,1,3,female,0.75,Sí
+471,0,3,male,,Sin dato
+472,0,3,male,38.0,No
+473,1,2,female,33.0,No
+474,1,2,female,23.0,No
+475,0,3,female,22.0,No
+476,0,1,male,,Sin dato
+477,0,2,male,34.0,No
+478,0,3,male,29.0,No
+479,0,3,male,22.0,No
+480,1,3,female,2.0,Sí
+481,0,3,male,9.0,Sí
+482,0,2,male,,Sin dato
+483,0,3,male,50.0,No
+484,1,3,female,63.0,No
+485,1,1,male,25.0,No
+486,0,3,female,,Sin dato
+487,1,1,female,35.0,No
+488,0,1,male,58.0,No
+489,0,3,male,30.0,No
+490,1,3,male,9.0,Sí
+491,0,3,male,,Sin dato
+492,0,3,male,21.0,No
+493,0,1,male,55.0,No
+494,0,1,male,71.0,No
+495,0,3,male,21.0,No
+496,0,3,male,,Sin dato
+497,1,1,female,54.0,No
+498,0,3,male,,Sin dato
+499,0,1,female,25.0,No
+500,0,3,male,24.0,No
+501,0,3,male,17.0,Sí
+502,0,3,female,21.0,No
+503,0,3,female,,Sin dato
+504,0,3,female,37.0,No
+505,1,1,female,16.0,Sí
+506,0,1,male,18.0,No
+507,1,2,female,33.0,No
+508,1,1,male,,Sin dato
+509,0,3,male,28.0,No
+510,1,3,male,26.0,No
+511,1,3,male,29.0,No
+512,0,3,male,,Sin dato
+513,1,1,male,36.0,No
+514,1,1,female,54.0,No
+515,0,3,male,24.0,No
+516,0,1,male,47.0,No
+517,1,2,female,34.0,No
+518,0,3,male,,Sin dato
+519,1,2,female,36.0,No
+520,0,3,male,32.0,No
+521,1,1,female,30.0,No
+522,0,3,male,22.0,No
+523,0,3,male,,Sin dato
+524,1,1,female,44.0,No
+525,0,3,male,,Sin dato
+526,0,3,male,40.5,No
+527,1,2,female,50.0,No
+528,0,1,male,,Sin dato
+529,0,3,male,39.0,No
+530,0,2,male,23.0,No
+531,1,2,female,2.0,Sí
+532,0,3,male,,Sin dato
+533,0,3,male,17.0,Sí
+534,1,3,female,,Sin dato
+535,0,3,female,30.0,No
+536,1,2,female,7.0,Sí
+537,0,1,male,45.0,No
+538,1,1,female,30.0,No
+539,0,3,male,,Sin dato
+540,1,1,female,22.0,No
+541,1,1,female,36.0,No
+542,0,3,female,9.0,Sí
+543,0,3,female,11.0,Sí
+544,1,2,male,32.0,No
+545,0,1,male,50.0,No
+546,0,1,male,64.0,No
+547,1,2,female,19.0,No
+548,1,2,male,,Sin dato
+549,0,3,male,33.0,No
+550,1,2,male,8.0,Sí
+551,1,1,male,17.0,Sí
+552,0,2,male,27.0,No
+553,0,3,male,,Sin dato
+554,1,3,male,22.0,No
+555,1,3,female,22.0,No
+556,0,1,male,62.0,No
+557,1,1,female,48.0,No
+558,0,1,male,,Sin dato
+559,1,1,female,39.0,No
+560,1,3,female,36.0,No
+561,0,3,male,,Sin dato
+562,0,3,male,40.0,No
+563,0,2,male,28.0,No
+564,0,3,male,,Sin dato
+565,0,3,female,,Sin dato
+566,0,3,male,24.0,No
+567,0,3,male,19.0,No
+568,0,3,female,29.0,No
+569,0,3,male,,Sin dato
+570,1,3,male,32.0,No
+571,1,2,male,62.0,No
+572,1,1,female,53.0,No
+573,1,1,male,36.0,No
+574,1,3,female,,Sin dato
+575,0,3,male,16.0,Sí
+576,0,3,male,19.0,No
+577,1,2,female,34.0,No
+578,1,1,female,39.0,No
+579,0,3,female,,Sin dato
+580,1,3,male,32.0,No
+581,1,2,female,25.0,No
+582,1,1,female,39.0,No
+583,0,2,male,54.0,No
+584,0,1,male,36.0,No
+585,0,3,male,,Sin dato
+586,1,1,female,18.0,No
+587,0,2,male,47.0,No
+588,1,1,male,60.0,No
+589,0,3,male,22.0,No
+590,0,3,male,,Sin dato
+591,0,3,male,35.0,No
+592,1,1,female,52.0,No
+593,0,3,male,47.0,No
+594,0,3,female,,Sin dato
+595,0,2,male,37.0,No
+596,0,3,male,36.0,No
+597,1,2,female,,Sin dato
+598,0,3,male,49.0,No
+599,0,3,male,,Sin dato
+600,1,1,male,49.0,No
+601,1,2,female,24.0,No
+602,0,3,male,,Sin dato
+603,0,1,male,,Sin dato
+604,0,3,male,44.0,No
+605,1,1,male,35.0,No
+606,0,3,male,36.0,No
+607,0,3,male,30.0,No
+608,1,1,male,27.0,No
+609,1,2,female,22.0,No
+610,1,1,female,40.0,No
+611,0,3,female,39.0,No
+612,0,3,male,,Sin dato
+613,1,3,female,,Sin dato
+614,0,3,male,,Sin dato
+615,0,3,male,35.0,No
+616,1,2,female,24.0,No
+617,0,3,male,34.0,No
+618,0,3,female,26.0,No
+619,1,2,female,4.0,Sí
+620,0,2,male,26.0,No
+621,0,3,male,27.0,No
+622,1,1,male,42.0,No
+623,1,3,male,20.0,No
+624,0,3,male,21.0,No
+625,0,3,male,21.0,No
+626,0,1,male,61.0,No
+627,0,2,male,57.0,No
+628,1,1,female,21.0,No
+629,0,3,male,26.0,No
+630,0,3,male,,Sin dato
+631,1,1,male,80.0,No
+632,0,3,male,51.0,No
+633,1,1,male,32.0,No
+634,0,1,male,,Sin dato
+635,0,3,female,9.0,Sí
+636,1,2,female,28.0,No
+637,0,3,male,32.0,No
+638,0,2,male,31.0,No
+639,0,3,female,41.0,No
+640,0,3,male,,Sin dato
+641,0,3,male,20.0,No
+642,1,1,female,24.0,No
+643,0,3,female,2.0,Sí
+644,1,3,male,,Sin dato
+645,1,3,female,0.75,Sí
+646,1,1,male,48.0,No
+647,0,3,male,19.0,No
+648,1,1,male,56.0,No
+649,0,3,male,,Sin dato
+650,1,3,female,23.0,No
+651,0,3,male,,Sin dato
+652,1,2,female,18.0,No
+653,0,3,male,21.0,No
+654,1,3,female,,Sin dato
+655,0,3,female,18.0,No
+656,0,2,male,24.0,No
+657,0,3,male,,Sin dato
+658,0,3,female,32.0,No
+659,0,2,male,23.0,No
+660,0,1,male,58.0,No
+661,1,1,male,50.0,No
+662,0,3,male,40.0,No
+663,0,1,male,47.0,No
+664,0,3,male,36.0,No
+665,1,3,male,20.0,No
+666,0,2,male,32.0,No
+667,0,2,male,25.0,No
+668,0,3,male,,Sin dato
+669,0,3,male,43.0,No
+670,1,1,female,,Sin dato
+671,1,2,female,40.0,No
+672,0,1,male,31.0,No
+673,0,2,male,70.0,No
+674,1,2,male,31.0,No
+675,0,2,male,,Sin dato
+676,0,3,male,18.0,No
+677,0,3,male,24.5,No
+678,1,3,female,18.0,No
+679,0,3,female,43.0,No
+680,1,1,male,36.0,No
+681,0,3,female,,Sin dato
+682,1,1,male,27.0,No
+683,0,3,male,20.0,No
+684,0,3,male,14.0,Sí
+685,0,2,male,60.0,No
+686,0,2,male,25.0,No
+687,0,3,male,14.0,Sí
+688,0,3,male,19.0,No
+689,0,3,male,18.0,No
+690,1,1,female,15.0,Sí
+691,1,1,male,31.0,No
+692,1,3,female,4.0,Sí
+693,1,3,male,,Sin dato
+694,0,3,male,25.0,No
+695,0,1,male,60.0,No
+696,0,2,male,52.0,No
+697,0,3,male,44.0,No
+698,1,3,female,,Sin dato
+699,0,1,male,49.0,No
+700,0,3,male,42.0,No
+701,1,1,female,18.0,No
+702,1,1,male,35.0,No
+703,0,3,female,18.0,No
+704,0,3,male,25.0,No
+705,0,3,male,26.0,No
+706,0,2,male,39.0,No
+707,1,2,female,45.0,No
+708,1,1,male,42.0,No
+709,1,1,female,22.0,No
+710,1,3,male,,Sin dato
+711,1,1,female,24.0,No
+712,0,1,male,,Sin dato
+713,1,1,male,48.0,No
+714,0,3,male,29.0,No
+715,0,2,male,52.0,No
+716,0,3,male,19.0,No
+717,1,1,female,38.0,No
+718,1,2,female,27.0,No
+719,0,3,male,,Sin dato
+720,0,3,male,33.0,No
+721,1,2,female,6.0,Sí
+722,0,3,male,17.0,Sí
+723,0,2,male,34.0,No
+724,0,2,male,50.0,No
+725,1,1,male,27.0,No
+726,0,3,male,20.0,No
+727,1,2,female,30.0,No
+728,1,3,female,,Sin dato
+729,0,2,male,25.0,No
+730,0,3,female,25.0,No
+731,1,1,female,29.0,No
+732,0,3,male,11.0,Sí
+733,0,2,male,,Sin dato
+734,0,2,male,23.0,No
+735,0,2,male,23.0,No
+736,0,3,male,28.5,No
+737,0,3,female,48.0,No
+738,1,1,male,35.0,No
+739,0,3,male,,Sin dato
+740,0,3,male,,Sin dato
+741,1,1,male,,Sin dato
+742,0,1,male,36.0,No
+743,1,1,female,21.0,No
+744,0,3,male,24.0,No
+745,1,3,male,31.0,No
+746,0,1,male,70.0,No
+747,0,3,male,16.0,Sí
+748,1,2,female,30.0,No
+749,0,1,male,19.0,No
+750,0,3,male,31.0,No
+751,1,2,female,4.0,Sí
+752,1,3,male,6.0,Sí
+753,0,3,male,33.0,No
+754,0,3,male,23.0,No
+755,1,2,female,48.0,No
+756,1,2,male,0.67,Sí
+757,0,3,male,28.0,No
+758,0,2,male,18.0,No
+759,0,3,male,34.0,No
+760,1,1,female,33.0,No
+761,0,3,male,,Sin dato
+762,0,3,male,41.0,No
+763,1,3,male,20.0,No
+764,1,1,female,36.0,No
+765,0,3,male,16.0,Sí
+766,1,1,female,51.0,No
+767,0,1,male,,Sin dato
+768,0,3,female,30.5,No
+769,0,3,male,,Sin dato
+770,0,3,male,32.0,No
+771,0,3,male,24.0,No
+772,0,3,male,48.0,No
+773,0,2,female,57.0,No
+774,0,3,male,,Sin dato
+775,1,2,female,54.0,No
+776,0,3,male,18.0,No
+777,0,3,male,,Sin dato
+778,1,3,female,5.0,Sí
+779,0,3,male,,Sin dato
+780,1,1,female,43.0,No
+781,1,3,female,13.0,Sí
+782,1,1,female,17.0,Sí
+783,0,1,male,29.0,No
+784,0,3,male,,Sin dato
+785,0,3,male,25.0,No
+786,0,3,male,25.0,No
+787,1,3,female,18.0,No
+788,0,3,male,8.0,Sí
+789,1,3,male,1.0,Sí
+790,0,1,male,46.0,No
+791,0,3,male,,Sin dato
+792,0,2,male,16.0,Sí
+793,0,3,female,,Sin dato
+794,0,1,male,,Sin dato
+795,0,3,male,25.0,No
+796,0,2,male,39.0,No
+797,1,1,female,49.0,No
+798,1,3,female,31.0,No
+799,0,3,male,30.0,No
+800,0,3,female,30.0,No
+801,0,2,male,34.0,No
+802,1,2,female,31.0,No
+803,1,1,male,11.0,Sí
+804,1,3,male,0.42,Sí
+805,1,3,male,27.0,No
+806,0,3,male,31.0,No
+807,0,1,male,39.0,No
+808,0,3,female,18.0,No
+809,0,2,male,39.0,No
+810,1,1,female,33.0,No
+811,0,3,male,26.0,No
+812,0,3,male,39.0,No
+813,0,2,male,35.0,No
+814,0,3,female,6.0,Sí
+815,0,3,male,30.5,No
+816,0,1,male,,Sin dato
+817,0,3,female,23.0,No
+818,0,2,male,31.0,No
+819,0,3,male,43.0,No
+820,0,3,male,10.0,Sí
+821,1,1,female,52.0,No
+822,1,3,male,27.0,No
+823,0,1,male,38.0,No
+824,1,3,female,27.0,No
+825,0,3,male,2.0,Sí
+826,0,3,male,,Sin dato
+827,0,3,male,,Sin dato
+828,1,2,male,1.0,Sí
+829,1,3,male,,Sin dato
+830,1,1,female,62.0,No
+831,1,3,female,15.0,Sí
+832,1,2,male,0.83,Sí
+833,0,3,male,,Sin dato
+834,0,3,male,23.0,No
+835,0,3,male,18.0,No
+836,1,1,female,39.0,No
+837,0,3,male,21.0,No
+838,0,3,male,,Sin dato
+839,1,3,male,32.0,No
+840,1,1,male,,Sin dato
+841,0,3,male,20.0,No
+842,0,2,male,16.0,Sí
+843,1,1,female,30.0,No
+844,0,3,male,34.5,No
+845,0,3,male,17.0,Sí
+846,0,3,male,42.0,No
+847,0,3,male,,Sin dato
+848,0,3,male,35.0,No
+849,0,2,male,28.0,No
+850,1,1,female,,Sin dato
+851,0,3,male,4.0,Sí
+852,0,3,male,74.0,No
+853,0,3,female,9.0,Sí
+854,1,1,female,16.0,Sí
+855,0,2,female,44.0,No
+856,1,3,female,18.0,No
+857,1,1,female,45.0,No
+858,1,1,male,51.0,No
+859,1,3,female,24.0,No
+860,0,3,male,,Sin dato
+861,0,3,male,41.0,No
+862,0,2,male,21.0,No
+863,1,1,female,48.0,No
+864,0,3,female,,Sin dato
+865,0,2,male,24.0,No
+866,1,2,female,42.0,No
+867,1,2,female,27.0,No
+868,0,1,male,31.0,No
+869,0,3,male,,Sin dato
+870,1,3,male,4.0,Sí
+871,0,3,male,26.0,No
+872,1,1,female,47.0,No
+873,0,1,male,33.0,No
+874,0,3,male,47.0,No
+875,1,2,female,28.0,No
+876,1,3,female,15.0,Sí
+877,0,3,male,20.0,No
+878,0,3,male,19.0,No
+879,0,3,male,,Sin dato
+880,1,1,female,56.0,No
+881,1,2,female,25.0,No
+882,0,3,male,33.0,No
+883,0,3,female,22.0,No
+884,0,2,male,28.0,No
+885,0,3,male,25.0,No
+886,0,3,female,39.0,No
+887,0,2,male,27.0,No
+888,1,1,female,19.0,No
+889,0,3,female,,Sin dato
+890,1,1,male,26.0,No
+891,0,3,male,32.0,No
